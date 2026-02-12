@@ -33,7 +33,7 @@ const notoDevanagari = Noto_Sans_Devanagari({
 })
 
 export const metadata: Metadata = {
-  title: "HealthBridge Kerala - Digital Health Records",
+  title: "Health Bridge Kerala - Digital Health Records",
   description: "Digital Health Record Management System for Migrant Workers in Kerala",
   generator: "v0.app",
 }

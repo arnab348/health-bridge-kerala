@@ -6,10 +6,10 @@ import { cn } from "@/lib/utils"
 import { useI18n } from "@/lib/i18n/context"
 
 const navigationItems = [
-  { href: "/dashboard", icon: "🏠", labelKey: "nav.home" },
-  { href: "/records", icon: "📋", labelKey: "nav.records" },
-  { href: "/chat", icon: "💬", labelKey: "nav.chat" },
-  { href: "/profile", icon: "👤", labelKey: "nav.profile" },
+  { href: "/dashboard", icon: "🏠", labelKey: "Home" },
+  { href: "/records", icon: "📋", labelKey: "Records" },
+  { href: "/chat", icon: "💬", labelKey: "Chat" },
+  { href: "/profile", icon: "👤", labelKey: "Profile" },
 ]
 
 export function BottomNavigation() {

@@ -42,7 +42,7 @@ export default function LandingPage() {
             <div className="absolute inset-0 w-16 h-16 border-4 border-primary/20 rounded-full animate-ping mx-auto"></div>
           </div>
           <div className="space-y-2">
-            <h2 className="text-xl font-semibold text-foreground">HealthBridge Kerala</h2>
+            <h2 className="text-xl font-semibold text-foreground">Health Bridge Kerala</h2>
             <p className="text-muted-foreground">{t("loading")}</p>
           </div>
         </div>
@@ -106,7 +106,7 @@ export default function LandingPage() {
               </div>
               <div>
                 <h1 className="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                  HealthBridge Kerala
+                  Health Bridge Kerala
                 </h1>
                 <p className="text-xs text-muted-foreground font-medium">Digital Health Records</p>
               </div>
@@ -132,10 +132,10 @@ export default function LandingPage() {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="space-y-8">
                 <div className="space-y-4">
-                  <Badge className="gap-2 bg-gradient-to-r from-emerald-500/10 to-emerald-600/10 text-emerald-700 border-emerald-200">
+                  {/* <Badge className="gap-2 bg-gradient-to-r from-emerald-500/10 to-emerald-600/10 text-emerald-700 border-emerald-200">
                     <Globe className="w-3 h-3" />
-                    UN SDG Aligned Healthcare
-                  </Badge>
+                   
+                  </Badge> */}
                   <h1 className="text-4xl lg:text-6xl font-bold text-balance">
                     Digital Health Records for{" "}
                     <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
@@ -327,7 +327,7 @@ export default function LandingPage() {
             <div className="space-y-8 max-w-3xl mx-auto">
               <h2 className="text-3xl lg:text-4xl font-bold">Ready to Transform Healthcare Access?</h2>
               <p className="text-xl text-primary-foreground/90">
-                Join thousands of migrant workers and healthcare providers who trust HealthBridge Kerala for
+                Join thousands of migrant workers and healthcare providers who trust Health Bridge Kerala for
                 comprehensive, culturally-sensitive healthcare management.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -359,7 +359,7 @@ export default function LandingPage() {
                 <div className="flex items-center justify-center w-10 h-10 bg-gradient-to-br from-primary to-primary/80 rounded-lg">
                   <Heart className="w-5 h-5 text-primary-foreground" />
                 </div>
-                <h3 className="text-lg font-semibold">HealthBridge Kerala</h3>
+                <h3 className="text-lg font-semibold">Health Bridge Kerala</h3>
               </div>
               <p className="text-sm text-muted-foreground">
                 Empowering migrant workers with accessible, comprehensive healthcare management aligned with UN
@@ -386,7 +386,7 @@ export default function LandingPage() {
             </div>
           </div>
           <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-            <p>&copy; 2024 HealthBridge Kerala. Built for migrant worker healthcare equity.</p>
+            <p>&copy; 2025 Health Bridge Kerala. Built for migrant worker healthcare equity.</p>
           </div>
         </div>
       </footer>

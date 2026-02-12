@@ -25,7 +25,7 @@ export function BackButton() {
       className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
     >
       <span>←</span>
-      <span className="text-sm font-medium">{t("nav.back")}</span>
+      <span className="text-sm font-medium">{t("Back")}</span>
     </Button>
   )
 }

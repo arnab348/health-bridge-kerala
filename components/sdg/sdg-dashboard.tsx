@@ -80,8 +80,8 @@ export function SDGDashboard() {
           <Globe className="h-6 w-6 text-blue-600" />
         </div>
         <div>
-          <h1 className="text-2xl font-bold text-gray-900">{t("sdg.dashboard.title")}</h1>
-          <p className="text-gray-600">{t("sdg.dashboard.subtitle")}</p>
+          <h1 className="text-2xl font-bold text-gray-900">{t("Substainable Development Goals(SDGs) : A Pathway To Better Future")}</h1>
+          <p className="text-gray-600">{t("Goals to End Proverty ,Promote Well-being for All")}</p>
         </div>
       </div>
 
@@ -89,7 +89,7 @@ export function SDGDashboard() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">{t("sdg.metrics.healthCoverage")}</CardTitle>
+            <CardTitle className="text-sm font-medium">{t("Health Coverage")}</CardTitle>
             <Heart className="h-4 w-4 text-green-600" />
           </CardHeader>
           <CardContent>
@@ -102,36 +102,36 @@ export function SDGDashboard() {
 
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">{t("sdg.metrics.preventiveCare")}</CardTitle>
+            <CardTitle className="text-sm font-medium">{t("Preventive Care")}</CardTitle>
             <Target className="h-4 w-4 text-blue-600" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold text-blue-600">{equityMetrics.preventiveCoverage.toFixed(1)}%</div>
-            <p className="text-xs text-gray-600">{t("sdg.metrics.preventiveCareDesc")}</p>
+            <p className="text-xs text-gray-600">{t("Preventive Care Desc")}</p>
           </CardContent>
         </Card>
 
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">{t("sdg.metrics.totalImpact")}</CardTitle>
+            <CardTitle className="text-sm font-medium">{t("Total Impact")}</CardTitle>
             <TrendingUp className="h-4 w-4 text-purple-600" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold text-purple-600">
               {Object.values(metrics.sdgProgress).reduce((a, b) => a + b, 0)}
             </div>
-            <p className="text-xs text-gray-600">{t("sdg.metrics.totalImpactDesc")}</p>
+            <p className="text-xs text-gray-600">{t("Total Impact")}</p>
           </CardContent>
         </Card>
 
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">{t("sdg.metrics.activeGoals")}</CardTitle>
+            <CardTitle className="text-sm font-medium">{t("Active Goals")}</CardTitle>
             <Award className="h-4 w-4 text-orange-600" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold text-orange-600">{Object.keys(metrics.sdgProgress).length}</div>
-            <p className="text-xs text-gray-600">{t("sdg.metrics.activeGoalsDesc")}</p>
+            <p className="text-xs text-gray-600">{t("Active Goals")}</p>
           </CardContent>
         </Card>
       </div>
@@ -139,18 +139,18 @@ export function SDGDashboard() {
       {/* SDG Progress Tabs */}
       <Tabs defaultValue="overview" className="space-y-4">
         <TabsList>
-          <TabsTrigger value="overview">{t("sdg.tabs.overview")}</TabsTrigger>
-          <TabsTrigger value="goals">{t("sdg.tabs.goals")}</TabsTrigger>
-          <TabsTrigger value="equity">{t("sdg.tabs.equity")}</TabsTrigger>
-          <TabsTrigger value="trends">{t("sdg.tabs.trends")}</TabsTrigger>
+          <TabsTrigger value="overview">{t("Overview")}</TabsTrigger>
+          <TabsTrigger value="goals">{t("Goals")}</TabsTrigger>
+          <TabsTrigger value="equity">{t("Equity")}</TabsTrigger>
+          <TabsTrigger value="trends">{t("Trends")}</TabsTrigger>
         </TabsList>
 
         <TabsContent value="overview" className="space-y-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <Card>
               <CardHeader>
-                <CardTitle>{t("sdg.charts.impactByGoal")}</CardTitle>
-                <CardDescription>{t("sdg.charts.impactByGoalDesc")}</CardDescription>
+                <CardTitle>{t("Impact By Goal")}</CardTitle>
+                <CardDescription>{t("")}</CardDescription>
               </CardHeader>
               <CardContent>
                 <ResponsiveContainer width="100%" height={300}>
@@ -167,8 +167,8 @@ export function SDGDashboard() {
 
             <Card>
               <CardHeader>
-                <CardTitle>{t("sdg.charts.goalDistribution")}</CardTitle>
-                <CardDescription>{t("sdg.charts.goalDistributionDesc")}</CardDescription>
+                <CardTitle>{t("Goal Distribution")}</CardTitle>
+                <CardDescription>{t("")}</CardDescription>
               </CardHeader>
               <CardContent>
                 <ResponsiveContainer width="100%" height={300}>
@@ -224,9 +224,9 @@ export function SDGDashboard() {
                   <CardContent>
                     <div className="space-y-2">
                       <div className="flex justify-between text-sm">
-                        <span>{t("sdg.progress.impact")}</span>
+                        <span>{t("Sdg Impact")}</span>
                         <span className="font-medium">
-                          {progress} {t("sdg.progress.actions")}
+                          {progress} {t("Sdg Actions")}
                         </span>
                       </div>
                       <Progress value={percentage} className="h-2" />
@@ -241,14 +241,14 @@ export function SDGDashboard() {
         <TabsContent value="equity" className="space-y-4">
           <Card>
             <CardHeader>
-              <CardTitle>{t("sdg.equity.title")}</CardTitle>
-              <CardDescription>{t("sdg.equity.description")}</CardDescription>
+              <CardTitle>{t("Equity Trend")}</CardTitle>
+              <CardDescription>{t("")}</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="space-y-4">
                 <div>
                   <div className="flex justify-between text-sm mb-2">
-                    <span>{t("sdg.equity.healthcareAccess")}</span>
+                    <span>{t("Healthcare Access")}</span>
                     <span className="font-medium">{equityMetrics.coverageRate.toFixed(1)}%</span>
                   </div>
                   <Progress value={equityMetrics.coverageRate} className="h-3" />
@@ -256,7 +256,7 @@ export function SDGDashboard() {
 
                 <div>
                   <div className="flex justify-between text-sm mb-2">
-                    <span>{t("sdg.equity.preventiveCare")}</span>
+                    <span>{t("preventiveCare")}</span>
                     <span className="font-medium">{equityMetrics.preventiveCoverage.toFixed(1)}%</span>
                   </div>
                   <Progress value={equityMetrics.preventiveCoverage} className="h-3" />
@@ -264,7 +264,7 @@ export function SDGDashboard() {
 
                 <div>
                   <div className="flex justify-between text-sm mb-2">
-                    <span>{t("sdg.equity.vaccinationRate")}</span>
+                    <span>{t("vaccinationRate")}</span>
                     <span className="font-medium">{metrics.vaccinationRate.toFixed(1)}%</span>
                   </div>
                   <Progress value={metrics.vaccinationRate} className="h-3" />
@@ -274,11 +274,11 @@ export function SDGDashboard() {
               <div className="grid grid-cols-2 gap-4 pt-4 border-t">
                 <div className="text-center">
                   <div className="text-2xl font-bold text-green-600">{equityMetrics.workersWithRecords}</div>
-                  <div className="text-sm text-gray-600">{t("sdg.equity.workersServed")}</div>
+                  <div className="text-sm text-gray-600">{t("Workers Served")}</div>
                 </div>
                 <div className="text-center">
                   <div className="text-2xl font-bold text-blue-600">{metrics.emergencyVisits}</div>
-                  <div className="text-sm text-gray-600">{t("sdg.equity.emergencyVisits")}</div>
+                  <div className="text-sm text-gray-600">{t("Emergency Visits")}</div>
                 </div>
               </div>
             </CardContent>
@@ -288,8 +288,8 @@ export function SDGDashboard() {
         <TabsContent value="trends" className="space-y-4">
           <Card>
             <CardHeader>
-              <CardTitle>{t("sdg.trends.title")}</CardTitle>
-              <CardDescription>{t("sdg.trends.description")}</CardDescription>
+              <CardTitle>{t("Trend Chart")}</CardTitle>
+              <CardDescription>{t("")}</CardDescription>
             </CardHeader>
             <CardContent>
               <ResponsiveContainer width="100%" height={400}>

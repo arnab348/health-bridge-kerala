@@ -54,7 +54,7 @@ export const translations = {
     creatingAccount: "Creating Account...",
 
     // App Header
-    appTitle: "HealthBridge Kerala",
+    appTitle: "Health Bridge Kerala",
     appSubtitle: "Digital Health Records for Migrant Workers",
     sdgAligned: "SDG Aligned",
     secureAccess: "Secure Access",

@@ -15,7 +15,7 @@ export function ChatInterface() {
       {
         id: "welcome",
         role: "assistant",
-        content: t("chat.welcome"),
+        content: t("May I Help You ?"),
       },
     ],
   })
@@ -28,8 +28,8 @@ export function ChatInterface() {
           <Bot className="h-5 w-5" />
         </div>
         <div>
-          <h2 className="font-semibold text-card-foreground">{t("chat.aiAssistant")}</h2>
-          <p className="text-sm text-muted-foreground">{t("chat.subtitle")}</p>
+          <h2 className="font-semibold text-card-foreground">{t("Health Assistant")}</h2>
+          <p className="text-sm text-muted-foreground">{t("")}</p>
         </div>
       </div>
 
@@ -86,7 +86,7 @@ export function ChatInterface() {
           <Input
             value={input}
             onChange={handleInputChange}
-            placeholder={t("chat.placeholder")}
+            placeholder={t("Enter Your Query")}
             className="flex-1"
             disabled={isLoading}
           />

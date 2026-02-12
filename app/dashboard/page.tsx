@@ -42,7 +42,7 @@ export default function Dashboard() {
             <div className="absolute inset-0 w-16 h-16 border-4 border-primary/20 rounded-full animate-ping mx-auto"></div>
           </div>
           <div className="space-y-2">
-            <h2 className="text-xl font-semibold text-foreground">HealthBridge Kerala</h2>
+            <h2 className="text-xl font-semibold text-foreground">Health Bridge Kerala</h2>
             <p className="text-muted-foreground">{t("loading")}</p>
           </div>
         </div>

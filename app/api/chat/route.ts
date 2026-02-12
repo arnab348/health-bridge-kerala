@@ -6,7 +6,7 @@ export async function POST(req: Request) {
 
   const result = await streamText({
     model: openai("gpt-4o-mini"),
-    system: `You are a helpful health assistant for the HealthBridge Kerala digital health record system, specifically designed for migrant workers in Kerala, India. 
+    system: `You are a helpful health assistant for the Health Bridge Kerala digital health record system, specifically designed for migrant workers in Kerala, India. 
 
     Your role:
     - Provide basic health information and preventive care guidance

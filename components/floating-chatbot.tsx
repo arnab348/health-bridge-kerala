@@ -20,7 +20,7 @@ export function FloatingChatbot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "1",
-      content: t("chat.welcome" as any),
+      content: t("How Can I Help You ?" as any),
       role: "assistant",
       timestamp: new Date(),
     },
@@ -101,8 +101,8 @@ export function FloatingChatbot() {
         <Card className="fixed bottom-36 right-4 z-50 w-80 h-96 flex flex-col shadow-xl">
           {/* Header */}
           <div className="p-4 border-b bg-blue-600 text-white rounded-t-lg">
-            <h3 className="font-semibold">🏥 {t("chat.aiAssistant" as any)}</h3>
-            <p className="text-sm opacity-90">{t("chat.subtitle" as any)}</p>
+            <h3 className="font-semibold">🏥 {t("CareConnect Ai" as any)}</h3>
+            <p className="text-sm opacity-90">{t("" as any)}</p>
           </div>
 
           {/* Messages */}
@@ -134,7 +134,7 @@ export function FloatingChatbot() {
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 onKeyPress={handleKeyPress}
-                placeholder={t("chat.placeholder" as any)}
+                placeholder={t("Tell Me Your Query " as any)}
                 className="flex-1"
                 disabled={isLoading}
               />
